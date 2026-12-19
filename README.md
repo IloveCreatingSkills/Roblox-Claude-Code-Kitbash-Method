@@ -125,6 +125,14 @@ To change the skill, edit the Claude copy and the files in `docs/`, `examples/` 
 - Codex paths and behaviour come from the official docs at the time of writing and are not tested here.
 - It is not for scripting, UI, terrain or full map layout.
 
+## Example
+
+![Tank example: without vs with the skill](assets/example_tank.png)
+
+Both tanks were built by Claude Haiku at medium effort from the same prompt, one without and one with this skill. Haiku is a small model on purpose, so expect rough results. This is one example, not a benchmark: a larger blind test is still running and its results will be published here when it is done, whatever they show.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Repo: github.com/IloveCreatingSkills/Roblox-Claude-Code-Kitbash-Method.
+
+Not affiliated with or endorsed by Roblox or Anthropic.
