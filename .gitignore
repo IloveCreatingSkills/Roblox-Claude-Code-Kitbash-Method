@@ -1,0 +1,23 @@
+# Review backups made while editing
+_backup_review/
+_backup_review*/
+
+# Blender backup files
+*.blend1
+*.blend2
+
+# Roblox place and model backups
+*.rbxl
+*.rbxlx
+*.rbxm
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and temp files
+.vscode/
+.idea/
+*.tmp
+*.log
