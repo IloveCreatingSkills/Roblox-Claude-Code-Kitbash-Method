@@ -4,12 +4,8 @@
 
 **A parts-kit method for Claude Code and Codex that aims to make AI-built Roblox models look less like "box + cylinder".** 🔧
 
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-supported-D97757)
 ![Codex](https://img.shields.io/badge/Codex-untested-lightgrey)
-![Roblox](https://img.shields.io/badge/Roblox-Studio-E2231A)
-![Blender](https://img.shields.io/badge/Blender-optional-F5792A)
-![Status: early](https://img.shields.io/badge/status-early-orange)
 
 <p align="center">
   <img src="assets/demo_tank_turntable.gif" alt="Turntable of two tanks: without the skill and with the skill" width="720">
