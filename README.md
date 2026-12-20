@@ -131,6 +131,8 @@ To change the skill, edit the Claude copy and the files in `docs/`, `examples/` 
 
 Both tanks were built by Claude Haiku at medium effort from the same prompt, one without and one with this skill. Haiku is a small model on purpose, so expect rough results. This is one example, not a benchmark: a larger blind test is still running and its results will be published here when it is done, whatever they show.
 
+The brief asked for a Leopard 2-style tank. The reference photo used in the test is not included here because its licence is unknown. For freely licensed photos of the real vehicle, see [Wikimedia Commons: Leopard 2](https://commons.wikimedia.org/wiki/Category:Leopard_2).
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Repo: github.com/IloveCreatingSkills/Roblox-Claude-Code-Kitbash-Method.
