@@ -36,7 +36,7 @@ $g.FillRectangle((Brush '#e8943a'), 0, 0, 14, $H)
 $fTitle = New-Object System.Drawing.Font 'Segoe UI', 64, ([System.Drawing.FontStyle]::Bold), 'Pixel'
 $fSub = New-Object System.Drawing.Font 'Segoe UI', 30, ([System.Drawing.FontStyle]::Regular), 'Pixel'
 $fSmall = New-Object System.Drawing.Font 'Segoe UI', 22, ([System.Drawing.FontStyle]::Regular), 'Pixel'
-$g.DrawString('Roblox Kitbash Method', $fTitle, (Brush '#f4f5f7'), 70, 80)
+$g.DrawString('Kitbash Skill', $fTitle, (Brush '#f4f5f7'), 70, 80)
 $g.DrawString('A parts-kit method for Claude Code and Codex', $fSub, (Brush '#c9ced8'), 74, 185)
 
 # icon panel

@@ -6,6 +6,7 @@ This file lives in `docs/` only. It is not copied into the skill folders.
 
 - Project logo
 - README redesign, tank example image and turntable GIF
+- Project title shortened to Kitbash Skill
 
 ## v0.2 (after internal tests)
 
