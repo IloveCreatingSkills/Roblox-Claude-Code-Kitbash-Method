@@ -2,6 +2,10 @@
 
 This file lives in `docs/` only. It is not copied into the skill folders.
 
+## Unreleased
+
+- README redesign, tank example image and turntable GIF
+
 ## v0.2 (after internal tests)
 
 Internal test builds in headless Blender showed three gaps in the skill. Changes:
