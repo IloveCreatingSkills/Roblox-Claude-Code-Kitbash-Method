@@ -4,6 +4,7 @@ This file lives in `docs/` only. It is not copied into the skill folders.
 
 ## Unreleased
 
+- Project logo
 - README redesign, tank example image and turntable GIF
 
 ## v0.2 (after internal tests)

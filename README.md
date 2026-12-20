@@ -1,5 +1,7 @@
 <div align="center">
 
+<p align="center"><img src="assets/logo.svg" width="128" alt="Roblox Kitbash Method logo"></p>
+
 # 🧱 Roblox Kitbash Method
 
 **A parts-kit method for Claude Code and Codex that aims to make AI-built Roblox models look less like "box + cylinder".** 🔧
